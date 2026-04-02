@@ -8,7 +8,7 @@ load_dotenv()
 
 app = Flask(__name__)
 
-# -------------------------------
+# -------------------------------clear
 # Groq API Configuration
 # -------------------------------
 API_KEY = os.getenv("GROQ_API_KEY")
