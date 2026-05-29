@@ -50,7 +50,7 @@ User Question:
 {user_message}
 
 Give the answer in this format:
-
+    
 Bhagavad Gita Verse:
 Explanation:
 Life Advice:
